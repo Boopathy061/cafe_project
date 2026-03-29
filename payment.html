@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Payment</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0;
+}
+
+.payment-box{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+width:350px;
+}
+
+h2{
+color:#ff4b5c;
+}
+
+.amount{
+font-size:28px;
+color:#333;
+margin:20px 0;
+font-weight:bold;
+}
+
+button{
+background:#ff4b5c;
+color:white;
+border:none;
+padding:12px 25px;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff1f3d;
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="payment-box">
+
+<h2>💳 Payment Page</h2>
+
+<p>Total Amount</p>
+
+<div class="amount" id="amount"></div>
+
+<br>
+
+<button onclick="payNow()">Pay Now</button>
+
+</div>
+
+<script>
+
+let total = localStorage.getItem("grandTotal");
+document.getElementById("amount").innerHTML = "₹ " + total;
+
+function payNow()
+{
+alert("Payment Successful 🎉");
+
+localStorage.clear();
+
+window.location.href = "menu.html";
+}
+
+</script>
+
+</body>
+
+</html>

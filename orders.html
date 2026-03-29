@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Your Orders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 style="text-align:center">Your Orders</h2>
+
+<table border="1" style="width:80%;margin:auto;text-align:center">
+
+<thead>
+<tr>
+<th>Image</th>
+<th>Item</th>
+<th>Rate</th>
+<th>Qty</th>
+<th>Total</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="orderList"></tbody>
+
+</table>
+
+<h2 id="grandTotal" style="text-align:center"></h2>
+<div style="text-align:center;margin-top:20px;">
+<button onclick="goToPayment()">Proceed To Payment</button>
+</div>
+<div style="text-align:center;margin-top:30px;">
+<button onclick="location.href='menu.html'">⬅ Back To Menu</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
